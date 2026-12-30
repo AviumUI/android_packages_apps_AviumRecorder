@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">錄音機</string>
+
+    <string name="action_search">搜尋錄音</string>
+    <string name="action_settings">設定</string>
+    <string name="action_close">關閉</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_save">儲存</string>
+    <string name="action_discard">捨棄</string>
+    <string name="action_delete">刪除</string>
+    <string name="action_rename">重新命名</string>
+    <string name="action_share">分享</string>
+    <string name="action_more">更多選項</string>
+    <string name="action_select_all">全選</string>
+    <string name="action_record">錄音</string>
+    <string name="action_pause">暫停</string>
+    <string name="action_resume">繼續</string>
+    <string name="action_stop">停止</string>
+    <string name="action_play">播放</string>
+    <string name="action_mark">標記</string>
+    <string name="action_skip_back_10s">倒轉 10 秒</string>
+    <string name="action_skip_forward_10s">快轉 10 秒</string>
+    <string name="action_grant_permission">允許麥克風權限</string>
+    <string name="action_open_settings">開啟系統設定</string>
+
+    <string name="search_placeholder">搜尋錄音…</string>
+    <string name="selected_count">已選取 %1$d 項</string>
+    <string name="section_today">今天</string>
+    <string name="section_yesterday">昨天</string>
+    <string name="section_earlier">更早</string>
+
+    <string name="empty_title">尚無錄音</string>
+    <string name="empty_subtitle">點選下方錄音按鈕，隨時記錄語音備忘、會議或靈感。</string>
+    <string name="search_empty_title">找不到相符的錄音</string>
+    <string name="search_empty_subtitle">請嘗試其他關鍵字或清除搜尋條件。</string>
+
+    <string name="permission_title">需要麥克風權限</string>
+    <string name="permission_rationale">錄音機需要麥克風權限才能錄製音訊。錄音檔案會儲存在裝置本機的 Recordings/AviumRecorder 資料夾中。</string>
+    <string name="permission_denied_hint">若先前拒絕了麥克風權限，請前往系統應用程式設定手動開啟。</string>
+
+    <string name="status_recording">錄音中</string>
+    <string name="status_paused">已暫停</string>
+    <string name="status_ready">就緒</string>
+    <string name="live_banner_recording">正在錄音 · 點選返回錄音面板</string>
+    <string name="live_banner_paused">錄音已暫停 · 點選返回錄音面板</string>
+
+    <string name="studio_title">錄音室</string>
+    <string name="studio_collapse">收合錄音面板</string>
+    <string name="studio_markers_count">%1$d 個標記</string>
+    <string name="studio_marker_added">已在 %1$s 新增標記</string>
+    <string name="studio_discard_title">捨棄本次錄音？</string>
+    <string name="studio_discard_message">目前的錄音內容將被永久刪除。</string>
+
+    <string name="markers_label">標記點</string>
+    <string name="speed_label">播放倍速 %1$s</string>
+
+    <string name="dialog_rename_title">重新命名錄音</string>
+    <string name="dialog_rename_hint">錄音名稱</string>
+    <string name="dialog_delete_title">刪除此錄音？</string>
+    <string name="dialog_delete_multi_title">刪除這 %1$d 筆錄音？</string>
+    <string name="dialog_delete_message">此操作無法復原。</string>
+
+    <string name="settings_title">錄音設定</string>
+    <string name="settings_section_audio">音訊與格式</string>
+    <string name="settings_section_behavior">行為與儲存空間</string>
+    <string name="settings_format">音訊格式</string>
+    <string name="settings_format_m4a">M4A (AAC)</string>
+    <string name="settings_format_wav">WAV (PCM)</string>
+    <string name="settings_format_m4a_desc">檔案小巧的高效能 AAC 音訊</string>
+    <string name="settings_format_wav_desc">無壓縮 16-bit 無損 PCM 音訊</string>
+    <string name="settings_quality">錄音品質</string>
+    <string name="settings_quality_standard">標準</string>
+    <string name="settings_quality_high">高音質</string>
+    <string name="settings_quality_studio">錄音室</string>
+    <string name="settings_quality_standard_desc">128 kbps · 44.1 kHz</string>
+    <string name="settings_quality_high_desc">192 kbps · 44.1 kHz</string>
+    <string name="settings_quality_studio_desc">256 kbps · 48 kHz</string>
+    <string name="settings_quality_wav_44">16-bit PCM · 44.1 kHz</string>
+    <string name="settings_quality_wav_48">16-bit PCM · 48 kHz</string>
+    <string name="settings_source">音源模式</string>
+    <string name="settings_source_default">預設</string>
+    <string name="settings_source_voice">人聲</string>
+    <string name="settings_source_unprocessed">原始</string>
+    <string name="settings_source_default_desc">均衡的系統預設麥克風調校</string>
+    <string name="settings_source_voice_desc">針對語音清晰度與降噪最佳化</string>
+    <string name="settings_source_unprocessed_desc">未經處理的原始麥克風訊號</string>
+    <string name="settings_keep_screen_on">錄音時保持螢幕開啟</string>
+    <string name="settings_keep_screen_on_desc">錄音期間防止螢幕自動休眠</string>
+    <string name="settings_storage_location">儲存資料夾</string>
+    <string name="settings_storage_path">Recordings/AviumRecorder</string>
+
+    <string name="notif_channel_name">音訊錄製</string>
+    <string name="notif_channel_desc">在錄音期間顯示即時狀態與控制按鈕</string>
+    <string name="notif_title_recording">正在錄音</string>
+    <string name="notif_title_paused">錄音已暫停</string>
+
+    <string name="snackbar_saved">錄音已儲存</string>
+    <string name="snackbar_discarded">已捨棄錄音</string>
+    <string name="snackbar_renamed">已重新命名</string>
+    <string name="snackbar_deleted">已刪除錄音</string>
+    <string name="snackbar_deleted_multi">已刪除 %1$d 筆錄音</string>
+    <string name="snackbar_rename_failed">無法重新命名此錄音</string>
+    <string name="snackbar_error_start">無法開始錄音</string>
+    <string name="snackbar_error_playback">無法播放此錄音</string>
+    <string name="snackbar_error_save">儲存錄音失敗</string>
+    <string name="share_chooser_title">分享錄音</string>
+    <string name="recording_name_prefix">錄音</string>
+</resources>

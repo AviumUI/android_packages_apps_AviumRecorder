@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Recorder</string>
+
+    <string name="action_search">Search recordings</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_discard">Discard</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_share">Share</string>
+    <string name="action_more">More options</string>
+    <string name="action_select_all">Select all</string>
+    <string name="action_record">Record</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_play">Play</string>
+    <string name="action_mark">Mark</string>
+    <string name="action_skip_back_10s">Rewind 10 seconds</string>
+    <string name="action_skip_forward_10s">Forward 10 seconds</string>
+    <string name="action_grant_permission">Allow microphone</string>
+    <string name="action_open_settings">Open settings</string>
+
+    <string name="search_placeholder">Search recordings…</string>
+    <string name="selected_count">%1$d selected</string>
+    <string name="section_today">Today</string>
+    <string name="section_yesterday">Yesterday</string>
+    <string name="section_earlier">Earlier</string>
+
+    <string name="empty_title">No recordings yet</string>
+    <string name="empty_subtitle">Tap the record button below to capture voice memos, meetings, or ideas.</string>
+    <string name="search_empty_title">No matching recordings</string>
+    <string name="search_empty_subtitle">Try a different keyword or clear the search filter.</string>
+
+    <string name="permission_title">Microphone access required</string>
+    <string name="permission_rationale">Recorder needs microphone access to capture audio. Recordings are stored privately on your device in Recordings/AviumRecorder.</string>
+    <string name="permission_denied_hint">If you previously denied microphone access, open system app settings to enable it.</string>
+
+    <string name="status_recording">Recording</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_ready">Ready</string>
+    <string name="live_banner_recording">Recording in progress · Tap to open</string>
+    <string name="live_banner_paused">Recording paused · Tap to open</string>
+
+    <string name="studio_title">Recording Studio</string>
+    <string name="studio_collapse">Minimize studio</string>
+    <string name="studio_markers_count">%1$d markers</string>
+    <string name="studio_marker_added">Marker added at %1$s</string>
+    <string name="studio_discard_title">Discard recording?</string>
+    <string name="studio_discard_message">The current recording will be permanently deleted.</string>
+
+    <string name="markers_label">Markers</string>
+    <string name="speed_label">Playback speed %1$s</string>
+
+    <string name="dialog_rename_title">Rename recording</string>
+    <string name="dialog_rename_hint">Recording name</string>
+    <string name="dialog_delete_title">Delete recording?</string>
+    <string name="dialog_delete_multi_title">Delete %1$d recordings?</string>
+    <string name="dialog_delete_message">This action cannot be undone.</string>
+
+    <string name="settings_title">Recording settings</string>
+    <string name="settings_section_audio">Audio &amp; Format</string>
+    <string name="settings_section_behavior">Behavior &amp; Storage</string>
+    <string name="settings_format">Audio format</string>
+    <string name="settings_format_m4a">M4A (AAC)</string>
+    <string name="settings_format_wav">WAV (PCM)</string>
+    <string name="settings_format_m4a_desc">Compact high-efficiency AAC audio</string>
+    <string name="settings_format_wav_desc">Uncompressed 16-bit lossless PCM audio</string>
+    <string name="settings_quality">Audio quality</string>
+    <string name="settings_quality_standard">Standard</string>
+    <string name="settings_quality_high">High</string>
+    <string name="settings_quality_studio">Studio</string>
+    <string name="settings_quality_standard_desc">128 kbps · 44.1 kHz</string>
+    <string name="settings_quality_high_desc">192 kbps · 44.1 kHz</string>
+    <string name="settings_quality_studio_desc">256 kbps · 48 kHz</string>
+    <string name="settings_quality_wav_44">16-bit PCM · 44.1 kHz</string>
+    <string name="settings_quality_wav_48">16-bit PCM · 48 kHz</string>
+    <string name="settings_source">Audio source</string>
+    <string name="settings_source_default">Default</string>
+    <string name="settings_source_voice">Voice</string>
+    <string name="settings_source_unprocessed">Raw</string>
+    <string name="settings_source_default_desc">Balanced system microphone tuning</string>
+    <string name="settings_source_voice_desc">Optimized for speech clarity and noise reduction</string>
+    <string name="settings_source_unprocessed_desc">Unprocessed raw microphone signal</string>
+    <string name="settings_keep_screen_on">Keep screen on</string>
+    <string name="settings_keep_screen_on_desc">Prevent the display from sleeping while recording</string>
+    <string name="settings_storage_location">Storage folder</string>
+    <string name="settings_storage_path">Recordings/AviumRecorder</string>
+
+    <string name="notif_channel_name">Audio recording</string>
+    <string name="notif_channel_desc">Shows live status and controls during active audio recordings</string>
+    <string name="notif_title_recording">Recording audio</string>
+    <string name="notif_title_paused">Recording paused</string>
+
+    <string name="snackbar_saved">Recording saved</string>
+    <string name="snackbar_discarded">Recording discarded</string>
+    <string name="snackbar_renamed">Recording renamed</string>
+    <string name="snackbar_deleted">Recording deleted</string>
+    <string name="snackbar_deleted_multi">%1$d recordings deleted</string>
+    <string name="snackbar_rename_failed">Unable to rename recording</string>
+    <string name="snackbar_error_start">Unable to start recording</string>
+    <string name="snackbar_error_playback">Unable to play this recording</string>
+    <string name="snackbar_error_save">Unable to save recording</string>
+    <string name="share_chooser_title">Share recording</string>
+    <string name="recording_name_prefix">Recording</string>
+</resources>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">レコーダー</string>
+
+    <string name="action_search">録音を検索</string>
+    <string name="action_settings">設定</string>
+    <string name="action_close">閉じる</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_save">保存</string>
+    <string name="action_discard">破棄</string>
+    <string name="action_delete">削除</string>
+    <string name="action_rename">名前を変更</string>
+    <string name="action_share">共有</string>
+    <string name="action_more">その他のオプション</string>
+    <string name="action_select_all">すべて選択</string>
+    <string name="action_record">録音</string>
+    <string name="action_pause">一時停止</string>
+    <string name="action_resume">再開</string>
+    <string name="action_stop">停止</string>
+    <string name="action_play">再生</string>
+    <string name="action_mark">マーカー</string>
+    <string name="action_skip_back_10s">10秒戻す</string>
+    <string name="action_skip_forward_10s">10秒進める</string>
+    <string name="action_grant_permission">マイクを許可</string>
+    <string name="action_open_settings">設定を開く</string>
+
+    <string name="search_placeholder">録音を検索…</string>
+    <string name="selected_count">%1$d 件選択中</string>
+    <string name="section_today">今日</string>
+    <string name="section_yesterday">昨日</string>
+    <string name="section_earlier">それ以前</string>
+
+    <string name="empty_title">録音がありません</string>
+    <string name="empty_subtitle">下の録音ボタンをタップして、音声メモや会議を記録しましょう。</string>
+    <string name="search_empty_title">一致する録音がありません</string>
+    <string name="search_empty_subtitle">別のキーワードを試すか、検索をクリアしてください。</string>
+
+    <string name="permission_title">マイクへのアクセスが必要です</string>
+    <string name="permission_rationale">音声を録音するにはマイク権限が必要です。録音ファイルは端末内の Recordings/AviumRecorder に保存されます。</string>
+    <string name="permission_denied_hint">以前に拒否した場合は、システム設定からマイク権限を有効にしてください。</string>
+
+    <string name="status_recording">録音中</string>
+    <string name="status_paused">一時停止中</string>
+    <string name="status_ready">準備完了</string>
+    <string name="live_banner_recording">録音中 · タップして開く</string>
+    <string name="live_banner_paused">録音を一時停止中 · タップして開く</string>
+
+    <string name="studio_title">録音スタジオ</string>
+    <string name="studio_collapse">パネルを折りたたむ</string>
+    <string name="studio_markers_count">マーカー %1$d 件</string>
+    <string name="studio_marker_added">%1$s にマーカーを追加しました</string>
+    <string name="studio_discard_title">録音を破棄しますか？</string>
+    <string name="studio_discard_message">現在の録音データは完全に削除されます。</string>
+
+    <string name="markers_label">マーカー</string>
+    <string name="speed_label">再生速度 %1$s</string>
+
+    <string name="dialog_rename_title">録音の名前を変更</string>
+    <string name="dialog_rename_hint">録音名</string>
+    <string name="dialog_delete_title">録音を削除しますか？</string>
+    <string name="dialog_delete_multi_title">%1$d 件の録音を削除しますか？</string>
+    <string name="dialog_delete_message">この操作は元に戻せません。</string>
+
+    <string name="settings_title">録音設定</string>
+    <string name="settings_section_audio">オーディオと形式</string>
+    <string name="settings_section_behavior">動作と保存先</string>
+    <string name="settings_format">オーディオ形式</string>
+    <string name="settings_format_m4a">M4A (AAC)</string>
+    <string name="settings_format_wav">WAV (PCM)</string>
+    <string name="settings_format_m4a_desc">軽量で高効率な AAC オーディオ</string>
+    <string name="settings_format_wav_desc">非圧縮 16-bit ロスレス PCM オーディオ</string>
+    <string name="settings_quality">録音品質</string>
+    <string name="settings_quality_standard">標準</string>
+    <string name="settings_quality_high">高音質</string>
+    <string name="settings_quality_studio">スタジオ</string>
+    <string name="settings_quality_standard_desc">128 kbps · 44.1 kHz</string>
+    <string name="settings_quality_high_desc">192 kbps · 44.1 kHz</string>
+    <string name="settings_quality_studio_desc">256 kbps · 48 kHz</string>
+    <string name="settings_quality_wav_44">16-bit PCM · 44.1 kHz</string>
+    <string name="settings_quality_wav_48">16-bit PCM · 48 kHz</string>
+    <string name="settings_source">オーディオソース</string>
+    <string name="settings_source_default">デフォルト</string>
+    <string name="settings_source_voice">音声</string>
+    <string name="settings_source_unprocessed">未処理</string>
+    <string name="settings_source_default_desc">バランスの取れた標準マイク設定</string>
+    <string name="settings_source_voice_desc">音声の明瞭さとノイズ低減に最適化</string>
+    <string name="settings_source_unprocessed_desc">未加工のマイク入力信号</string>
+    <string name="settings_keep_screen_on">録音中は画面をオンに保つ</string>
+    <string name="settings_keep_screen_on_desc">録音中に画面が消灯するのを防ぎます</string>
+    <string name="settings_storage_location">保存先フォルダ</string>
+    <string name="settings_storage_path">Recordings/AviumRecorder</string>
+
+    <string name="notif_channel_name">音声録音</string>
+    <string name="notif_channel_desc">録音中のリアルタイム状態と操作ボタンを表示します</string>
+    <string name="notif_title_recording">録音中</string>
+    <string name="notif_title_paused">録音を一時停止中</string>
+
+    <string name="snackbar_saved">録音を保存しました</string>
+    <string name="snackbar_discarded">録音を破棄しました</string>
+    <string name="snackbar_renamed">名前を変更しました</string>
+    <string name="snackbar_deleted">録音を削除しました</string>
+    <string name="snackbar_deleted_multi">%1$d 件の録音を削除しました</string>
+    <string name="snackbar_rename_failed">名前を変更できませんでした</string>
+    <string name="snackbar_error_start">録音を開始できませんでした</string>
+    <string name="snackbar_error_playback">この録音を再生できません</string>
+    <string name="snackbar_error_save">録音の保存に失敗しました</string>
+    <string name="share_chooser_title">録音を共有</string>
+    <string name="recording_name_prefix">録音</string>
+</resources>
